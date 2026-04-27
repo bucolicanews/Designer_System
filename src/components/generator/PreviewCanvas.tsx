@@ -1,6 +1,8 @@
 import { useDS, type DesignSystem, type ColorTokens } from "@/lib/ds-store";
 import { getTypeScale, getSpacingScale } from "@/lib/exporters";
+import { AlignJustify, Leaf } from "lucide-react";
 import { useMemo } from "react";
+import { text } from "stream/consumers";
 
 /**
  * Live preview rendered in a scoped container that injects the user's tokens
@@ -32,7 +34,12 @@ export function PreviewCanvas() {
   return (
     <div
       className="ds-preview min-h-full"
-      style={{ ...styleVars, fontFamily: `"${ds.typography.fontBody}", sans-serif` }}
+  style = {{
+    justifcontent: "center",
+      AlignJustify: "center",
+        textAlign: "center",...styleVars, fontFamily: `"${ds.typography.fontBody}", sans-serif`
+  }
+}
     >
       <div className="p-8 space-y-8 max-w-4xl mx-auto">
         {/* HERO */}
@@ -57,25 +64,26 @@ export function PreviewCanvas() {
               <span className="h-1.5 w-1.5 rounded-full animate-pulse" style={{ background: `hsl(${c.primary})` }} />
               {ds.meta.name}
             </div>
-            <h1
-              style={{
+  < h2  style = {{ 
                 fontFamily: `"${ds.typography.fontDisplay}"`,
                 fontSize: `${type["4xl"]}px`,
                 fontWeight: ds.typography.weightHeading,
                 lineHeight: 1.1,
                 letterSpacing: `${ds.typography.letterSpacing}em`,
-                color: `hsl(${c.foreground})`,
-              }}
+    color: `hsl(${c.foreground})`, 
+
+        }}
             >
               Componentes feitos para escalar.
-            </h1>
+            </h2>
             <p
               style={{
                 fontSize: `${type.lg}px`,
                 lineHeight: ds.typography.lineHeight,
-                color: `hsl(${c.mutedForeground})`,
-                marginTop: spacing[4],
-                maxWidth: 520,
+    color: `hsl(${c.mutedForeground})`,
+    fontFamily: `"${ds.typography.fontMono}"`,
+
+
               }}
             >
               {ds.meta.description}
@@ -126,7 +134,7 @@ export function PreviewCanvas() {
                     letterSpacing: `${ds.typography.letterSpacing}em`,
                   }}
                 >
-              Jota Design System a sua melhor opção
+              Jota Design System 
                 </span>
               </div>
             ))}

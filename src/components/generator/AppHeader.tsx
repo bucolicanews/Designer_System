@@ -35,9 +35,9 @@ export function AppHeader({ onExport, onGithub }: Props) {
             <Github className="h-4 w-4" />
             <span className="hidden sm:inline">GitHub</span>
           </Button>
-          <Button size="sm" onClick={onExport} className="gap-2 bg-gradient-accent text-primary-foreground hover:opacity-90 shadow-glow font-semibold">
+    < Button  size = "sm" onClick = { onExport }  className = "gap-2 bg-gradient-accent text-primary-foreground hover:opacity-90 shadow-glow font-semibold" >
             <Download className="h-4 w-4" />
-            Exportar
+    <span className="hidden sm:inline" > Exportar </span>
           </Button>
         </div>
       </div>
