@@ -1,4 +1,4 @@
-import { useDS } from "@/lib/ds-store";
+import { useDS, type DesignSystem, type ColorTokens } from "@/lib/ds-store";
 import { getTypeScale, getSpacingScale } from "@/lib/exporters";
 import { useMemo } from "react";
 
@@ -268,12 +268,12 @@ export function PreviewCanvas() {
 }
 
 function Section({
-  title, children, c, type, ds,
+  title, children, c, ds,
 }: {
   title: string; children: React.ReactNode;
-  c: ReturnType<typeof useDS>["colors"];
+  c: ColorTokens;
   type: ReturnType<typeof getTypeScale>;
-  ds: ReturnType<typeof useDS>;
+  ds: DesignSystem;
 }) {
   return (
     <div>
