@@ -13,6 +13,7 @@ import {
 } from "@/components/ui/select";
 import { Button } from "@/components/ui/button";
 import { RotateCcw, Palette, Type, Ruler, Square, Layers, Tag } from "lucide-react";
+import { ShadowEditor } from "./ShadowEditor";
 
 const FONTS = [
   "Inter",
@@ -152,17 +153,17 @@ export function FormPanel() {
         </div>
       </FormSection>
 
-      <FormSection number="06" title="Sombras" description="Edite as elevações em CSS puro">
-        {(["sm", "md", "lg", "xl", "glow"] as const).map((k) => (
-          <div key={k}>
-            <label className="text-xs font-medium text-foreground/90 mb-1.5 block uppercase font-mono">{k}</label>
-            <Input
+      <FormSection number="06" title="Sombras" description="Presets, controles visuais ou CSS bruto">
+        <div className="space-y-2">
+          {(["sm", "md", "lg", "xl", "glow"] as const).map((k) => (
+            <ShadowEditor
+              key={k}
+              label={k}
               value={ds.shadows[k]}
-              onChange={(e) => ds.setShadow(k, e.target.value)}
-              className="bg-surface-2 border-hairline font-mono text-[11px] h-8"
+              onChange={(v) => ds.setShadow(k, v)}
             />
-          </div>
-        ))}
+          ))}
+        </div>
       </FormSection>
 
       <Button
