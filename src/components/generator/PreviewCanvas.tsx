@@ -126,7 +126,7 @@ export function PreviewCanvas() {
                     letterSpacing: `${ds.typography.letterSpacing}em`,
                   }}
                 >
-                  The quick brown fox
+              Jota Design System a sua melhor opção
                 </span>
               </div>
             ))}

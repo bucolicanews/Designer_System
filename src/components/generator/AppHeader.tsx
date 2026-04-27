@@ -5,7 +5,7 @@ type Props = {
   onExport: () => void;
   onGithub: () => void;
 };
-
+const text = "Acompanhe o desenvolvimento "
 export function AppHeader({ onExport, onGithub }: Props) {
   return (
     <header className="sticky top-0 z-40 glass border-b border-hairline">
@@ -18,7 +18,7 @@ export function AppHeader({ onExport, onGithub }: Props) {
             </div>
           </div>
           <div className="flex flex-col leading-none">
-            <span className="font-display text-lg font-bold tracking-tight">Tokenforge</span>
+    <span className="font-display text-lg font-bold tracking-tight" > JotaDesignerSystem </span>
             <span className="text-[11px] font-mono text-muted-foreground uppercase tracking-widest">
               Design System Generator
             </span>
@@ -27,7 +27,7 @@ export function AppHeader({ onExport, onGithub }: Props) {
 
         <div className="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-full bg-surface-2 border border-hairline">
           <Sparkles className="h-3.5 w-3.5 text-primary" />
-          <span className="text-xs text-muted-foreground">Live preview · Tokens W3C · Tailwind</span>
+    <span className="text-xs text-muted-foreground" > { text } </span>
         </div>
 
         <div className="flex items-center gap-2">

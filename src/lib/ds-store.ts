@@ -82,8 +82,8 @@ type Store = DesignSystem & {
 
 export const DEFAULT_DS: DesignSystem = {
   meta: {
-    name: "Acme Design System",
-    description: "A modern, accessible design system.",
+    name: "Jota Design System",
+    description: "Designmare System para a marca JOTA, focada em produtos de alta qualidade e inovação.",
     prefix: "ds",
   },
   colors: {
